@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="call_titulo">Llamada</string>
+    <string name="call_telefono">Teléfono: %1$s</string>
+    <string name="call_volver">Volver</string>
+    <string name="msg_sin_numero">No hay número de teléfono</string>
+    <string name="msg_permiso_denegado">Permiso de llamada denegado</string>
+    <string name="msg_no_llamar">No se puede realizar la llamada</string>
+    <string name="msg_no_marcador">No se puede abrir el marcador</string>
+</resources>
